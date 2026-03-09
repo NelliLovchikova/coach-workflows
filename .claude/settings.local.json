@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Gmail__gmail_search_messages",
+      "Bash(TZ='Australia/Perth' date:*)",
+      "Bash(test:*)",
+      "Bash(obsidian:*)",
+      "mcp__claude_ai_Google_Calendar__gcal_list_events",
+      "mcp__claude_ai_Slack__slack_search_public_and_private",
+      "mcp__claude_ai_Slack__slack_search_channels",
+      "mcp__claude_ai_Slack__slack_read_channel",
+      "Bash(cat:*)",
+      "mcp__claude_ai_Slack__slack_send_message",
+      "Bash(jira issue:*)",
+      "Bash(curl:*)",
+      "Bash(TZ=Australia/Perth date +%Y-%m-%d %H:%M:*)",
+      "mcp__claude_ai_Gmail__gmail_read_message",
+      "mcp__claude_ai_Slack__slack_search_users",
+      "mcp__claude_ai_Slack__slack_read_thread",
+      "mcp__claude_ai_Atlassian__searchJiraIssuesUsingJql"
+    ]
+  }
+}
